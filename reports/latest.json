@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_sha256": "10ebd7479ee6bde7c1c5894cc0aab62ace93afae24866c4cb0e188ec7cf1327c",
   "base_version": "2026-11-25.2",
-  "collected_at": "2026-11-30T02:42:35.742971+00:00",
+  "collected_at": "2026-12-01T09:55:19.225853+00:00",
   "source_url": "https://www.bandaispirits.co.jp/products/search/result.php?search=true&category=1&sort=salesdate&order=decs&dsp_cnt=60",
   "items": [
     {
@@ -34,9 +34,12 @@
       "listed_release_date": null,
       "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844760",
       "eligible": false,
-      "reason": "公式説明書の一致が0件または複数です",
+      "reason": "既存JANの説明書URLを確認できません",
       "kind": "発売日補完",
-      "id": "d1cbfd54c90f533daab3cc58"
+      "name": "HG 1/144 ハイドラガンダム",
+      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5754",
+      "release_date": null,
+      "id": "96d7d2f4d64f895e5f68c2e1"
     },
     {
       "jan": "4573102739506",
