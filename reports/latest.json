@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_sha256": "10ebd7479ee6bde7c1c5894cc0aab62ace93afae24866c4cb0e188ec7cf1327c",
   "base_version": "2026-11-25.2",
-  "collected_at": "2026-12-01T09:55:19.225853+00:00",
+  "collected_at": "2026-12-02T16:47:24.072726+00:00",
   "source_url": "https://www.bandaispirits.co.jp/products/search/result.php?search=true&category=1&sort=salesdate&order=decs&dsp_cnt=60",
   "items": [
     {
@@ -28,6 +28,17 @@
       "id": "dc376dab091ec15f0936f7eb"
     },
     {
+      "jan": "4580886844623",
+      "listed_name": "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
+      "listed_release_date": null,
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844623",
+      "eligible": false,
+      "reason": "公式説明書の一致が0件または複数です",
+      "kind": "JAN追加",
+      "id": "b8aaa6738bb5998e19aed659"
+    },
+    {
       "jan": "4580886844760",
       "listed_name": "HG 1/144 ハイドラガンダム",
       "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844760000&grp_id=5325",
@@ -40,6 +51,21 @@
       "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5754",
       "release_date": null,
       "id": "96d7d2f4d64f895e5f68c2e1"
+    },
+    {
+      "jan": "4580886844555",
+      "listed_name": "HG 1/144 ガンダムアシュタロン",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325",
+      "listed_release_date": "2026-11-28",
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844555",
+      "eligible": true,
+      "reason": "公式説明書の単一結果と商品名を照合済み。運営者の確認待ち",
+      "kind": "JAN追加",
+      "name": "HG 1/144 ガンダムアシュタロン",
+      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5749",
+      "release_date": "2026-11-28",
+      "target_product_id": null,
+      "id": "c7c48ca335006fcaac7d0b4c"
     },
     {
       "jan": "4573102739506",
@@ -69,6 +95,6 @@
   ],
   "errors": [],
   "scanned": 60,
-  "already_known": 55,
+  "already_known": 53,
   "remaining": 0
 }
