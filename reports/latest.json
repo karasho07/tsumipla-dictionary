@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "base_sha256": "10ebd7479ee6bde7c1c5894cc0aab62ace93afae24866c4cb0e188ec7cf1327c",
-  "base_version": "2026-11-25.2",
-  "collected_at": "2026-12-11T10:54:26.583582+00:00",
+  "base_sha256": "3f286691538c268bbff5b29c498d7825a51d4505eddf0e4e748c87345528dd5a",
+  "base_version": "2026-12-12.1",
+  "collected_at": "2026-12-12T11:02:06.120828+00:00",
   "source_url": "https://www.bandaispirits.co.jp/products/search/result.php?search=true&category=1&sort=salesdate&order=decs&dsp_cnt=60",
   "items": [
     {
@@ -13,8 +13,8 @@
       "source_url": "https://manual.bandai-hobby.net/?freeword=4580886853601",
       "eligible": false,
       "reason": "公式説明書の一致が0件または複数です",
-      "kind": "JAN追加",
-      "id": "b70469fa4dc43058251dadb6"
+      "kind": "発売日補完",
+      "id": "b30f88a0bf45105ad7d4497f"
     },
     {
       "jan": "4580886848782",
@@ -24,30 +24,8 @@
       "source_url": "https://manual.bandai-hobby.net/?freeword=4580886848782",
       "eligible": false,
       "reason": "公式説明書の一致が0件または複数です",
-      "kind": "JAN追加",
-      "id": "dc376dab091ec15f0936f7eb"
-    },
-    {
-      "jan": "4573102743282",
-      "listed_name": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
-      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102743282000&grp_id=5325",
-      "listed_release_date": "2026-12-12",
-      "source_url": "https://manual.bandai-hobby.net/?freeword=4573102743282",
-      "eligible": false,
-      "reason": "公式説明書の一致が0件または複数です",
-      "kind": "JAN追加",
-      "id": "bfeea9fa7f1a10f15489b5ec"
-    },
-    {
-      "jan": "4580886844623",
-      "listed_name": "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
-      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
-      "listed_release_date": "2026-12-12",
-      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844623",
-      "eligible": false,
-      "reason": "公式説明書の一致が0件または複数です",
-      "kind": "JAN追加",
-      "id": "932f94522ffe825a06d0deab"
+      "kind": "発売日補完",
+      "id": "3e3c9924db6f89cd1e103b79"
     },
     {
       "jan": "4580886844760",
@@ -64,35 +42,6 @@
       "id": "96d7d2f4d64f895e5f68c2e1"
     },
     {
-      "jan": "4580886844555",
-      "listed_name": "HG 1/144 ガンダムアシュタロン",
-      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325",
-      "listed_release_date": "2026-11-28",
-      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844555",
-      "eligible": true,
-      "reason": "公式説明書の単一結果と商品名を照合済み。運営者の確認待ち",
-      "kind": "JAN追加",
-      "name": "HG 1/144 ガンダムアシュタロン",
-      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5749",
-      "release_date": "2026-11-28",
-      "target_product_id": null,
-      "id": "c7c48ca335006fcaac7d0b4c"
-    },
-    {
-      "jan": "4573102739506",
-      "listed_name": "GUNDAM ASSEMBLE PAINT PACK 01 [PA01]",
-      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102739506000&grp_id=5325",
-      "listed_release_date": "2026-10-31",
-      "source_url": "https://manual.bandai-hobby.net/?freeword=4573102739506",
-      "eligible": false,
-      "reason": "既存JANの説明書URLを確認できません",
-      "kind": "発売日補完",
-      "name": "GUNDAM ASSEMBLE PAINT PACK 01 [PA01]",
-      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5714",
-      "release_date": "2026-10-31",
-      "id": "fd0be7eae8753aa18181fa04"
-    },
-    {
       "jan": "4573102725691",
       "listed_name": "RG 1/144 RX-78-2 ガンダム Ver.2.0 [初音ミクVer.]",
       "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102725691000&grp_id=5325",
@@ -106,6 +55,6 @@
   ],
   "errors": [],
   "scanned": 60,
-  "already_known": 52,
+  "already_known": 56,
   "remaining": 0
 }
