@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dictionary_version": "2026-11-25.2",
+  "dictionary_version": "2026-12-12.1",
   "products": [
     {
       "product_id": "hg-import-v1-2",
@@ -17,7 +17,7 @@
       "name": "HG 1/144 ガンダムアシュタロン",
       "grade": "HG",
       "scale": "1/144",
-      "release_date": null,
+      "release_date": "2026-11-28",
       "image_url": null,
       "official_manual_url": null,
       "source_row": "3"
@@ -21054,7 +21054,7 @@
       "name": "GUNDAM ASSEMBLE PAINT PACK 01 [PA01]",
       "grade": null,
       "scale": null,
-      "release_date": null,
+      "release_date": "2026-10-31",
       "image_url": null,
       "official_manual_url": null,
       "source_row": null
@@ -41015,6 +41015,46 @@
       "grade": null,
       "scale": null,
       "release_date": "2025-09-20",
+      "image_url": null,
+      "official_manual_url": null,
+      "source_row": null
+    },
+    {
+      "product_id": "official-code-4580886853601",
+      "name": "HG 1/144 ティエルヴァ",
+      "grade": "HG",
+      "scale": "1/144",
+      "release_date": null,
+      "image_url": null,
+      "official_manual_url": null,
+      "source_row": null
+    },
+    {
+      "product_id": "official-code-4580886848782",
+      "name": "HG 1/144 ジーライン・アサルトアーマー",
+      "grade": "HG",
+      "scale": "1/144",
+      "release_date": null,
+      "image_url": null,
+      "official_manual_url": null,
+      "source_row": null
+    },
+    {
+      "product_id": "official-code-4573102743282",
+      "name": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
+      "grade": null,
+      "scale": null,
+      "release_date": "2026-12-12",
+      "image_url": null,
+      "official_manual_url": null,
+      "source_row": null
+    },
+    {
+      "product_id": "official-code-4580886844623",
+      "name": "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
+      "grade": "MG",
+      "scale": "1/100",
+      "release_date": "2026-12-12",
       "image_url": null,
       "official_manual_url": null,
       "source_row": null
@@ -80413,6 +80453,51 @@
       "verified_at": "2026-11-25",
       "verification_basis": "official_product_code",
       "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102686923000&grp_id=5325"
+    },
+    "4580886853601": {
+      "product_id": "official-code-4580886853601",
+      "verification": "reviewed_match",
+      "source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886853601000&grp_id=5325",
+      "matched_name": "HG 1/144 ティエルヴァ",
+      "verified_at": "2026-12-12",
+      "verification_basis": "official_product_code",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886853601000&grp_id=5325"
+    },
+    "4580886848782": {
+      "product_id": "official-code-4580886848782",
+      "verification": "reviewed_match",
+      "source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886848782000&grp_id=5325",
+      "matched_name": "HG 1/144 ジーライン・アサルトアーマー",
+      "verified_at": "2026-12-12",
+      "verification_basis": "official_product_code",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886848782000&grp_id=5325"
+    },
+    "4573102743282": {
+      "product_id": "official-code-4573102743282",
+      "verification": "reviewed_match",
+      "source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102743282000&grp_id=5325",
+      "matched_name": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
+      "verified_at": "2026-12-12",
+      "verification_basis": "official_product_code",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102743282000&grp_id=5325"
+    },
+    "4580886844623": {
+      "product_id": "official-code-4580886844623",
+      "verification": "reviewed_match",
+      "source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
+      "matched_name": "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
+      "verified_at": "2026-12-12",
+      "verification_basis": "official_product_code",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325"
+    },
+    "4580886844555": {
+      "product_id": "hg-import-v1-3",
+      "verification": "reviewed_match",
+      "source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325",
+      "matched_name": "HG 1/144 ガンダムアシュタロン",
+      "verified_at": "2026-12-12",
+      "verification_basis": "official_product_code",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325"
     }
   }
 }

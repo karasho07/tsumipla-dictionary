@@ -1,0 +1,152 @@
+{
+  "created_at": "2026-12-12T03:54:58.609290+00:00",
+  "base_sha256": "10ebd7479ee6bde7c1c5894cc0aab62ace93afae24866c4cb0e188ec7cf1327c",
+  "result_sha256": "3f286691538c268bbff5b29c498d7825a51d4505eddf0e4e748c87345528dd5a",
+  "version": "2026-12-12.1",
+  "approved": [
+    {
+      "jan": "4580886853601",
+      "listed_name": "HG 1/144 ティエルヴァ",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886853601000&grp_id=5325",
+      "listed_release_date": null,
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886853601",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "JAN追加",
+      "id": "b16a44cd308a2e0648ab1d8d",
+      "name": "HG 1/144 ティエルヴァ",
+      "official_manual_url": null,
+      "target_product_id": null,
+      "release_date": null,
+      "verification_basis": "official_product_code"
+    },
+    {
+      "jan": "4580886848782",
+      "listed_name": "HG 1/144 ジーライン・アサルトアーマー",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886848782000&grp_id=5325",
+      "listed_release_date": null,
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886848782",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "JAN追加",
+      "id": "dbe6b51c76637664ab2ff9cc",
+      "name": "HG 1/144 ジーライン・アサルトアーマー",
+      "official_manual_url": null,
+      "target_product_id": null,
+      "release_date": null,
+      "verification_basis": "official_product_code"
+    },
+    {
+      "jan": "4573102743282",
+      "listed_name": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102743282000&grp_id=5325",
+      "listed_release_date": "2026-12-12",
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4573102743282",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "JAN追加",
+      "id": "7380368836c32dafc23efc3e",
+      "name": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
+      "official_manual_url": null,
+      "target_product_id": null,
+      "release_date": "2026-12-12",
+      "verification_basis": "official_product_code"
+    },
+    {
+      "jan": "4580886844623",
+      "listed_name": "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
+      "listed_release_date": "2026-12-12",
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844623",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "JAN追加",
+      "id": "44f79ca5a0ad69348ef3e132",
+      "name": "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
+      "official_manual_url": null,
+      "target_product_id": null,
+      "release_date": "2026-12-12",
+      "verification_basis": "official_product_code"
+    },
+    {
+      "jan": "4580886844760",
+      "listed_name": "HG 1/144 ハイドラガンダム",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844760000&grp_id=5325",
+      "listed_release_date": null,
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844760",
+      "eligible": true,
+      "reason": "公式情報を人が確認して承認済み（確認記録あり）",
+      "kind": "発売日補完",
+      "name": "HG 1/144 ハイドラガンダム",
+      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5754",
+      "release_date": null,
+      "id": "dbc5dce4140aa3f14d0a629b",
+      "target_product_id": "operator-jan-4580886844760",
+      "manual_review": {
+        "checked_at": "2026-12-12T03:54:37.500628+00:00",
+        "note": "公式商品ページでJAN・商品名・仕様を確認。",
+        "confirmed_jan": "4580886844760",
+        "confirmed_name": "HG 1/144 ハイドラガンダム",
+        "sources": [
+          {
+            "url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844760000&grp_id=5325",
+            "sha256": "266790cb96fa5cebb7ad359729043b4cf3060fef8724f74778c83f684bf136ec"
+          },
+          {
+            "url": "https://manual.bandai-hobby.net/menus/detail/5754",
+            "sha256": "78ba50fcc2cbeb3fc4e15e1a0031bdd5f1f59e6d61650022093fc2b79536147d"
+          }
+        ],
+        "original_reason": "同じ商品名または説明書に複数の商品IDがあります"
+      }
+    },
+    {
+      "jan": "4580886844555",
+      "listed_name": "HG 1/144 ガンダムアシュタロン",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325",
+      "listed_release_date": "2026-11-28",
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4580886844555",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "JAN追加",
+      "name": "HG 1/144 ガンダムアシュタロン",
+      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5749",
+      "release_date": "2026-11-28",
+      "target_product_id": "hg-import-v1-3",
+      "id": "c0b6797c4292149befbbff47",
+      "verification_basis": "official_product_code"
+    },
+    {
+      "jan": "4573102739506",
+      "listed_name": "GUNDAM ASSEMBLE PAINT PACK 01 [PA01]",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102739506000&grp_id=5325",
+      "listed_release_date": "2026-10-31",
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4573102739506",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "発売日補完",
+      "name": "GUNDAM ASSEMBLE PAINT PACK 01 [PA01]",
+      "official_manual_url": "https://manual.bandai-hobby.net/menus/detail/5714",
+      "release_date": "2026-10-31",
+      "id": "e225a957b999cb9d9b032708",
+      "target_product_id": "operator-jan-4573102739506",
+      "verification_basis": "official_product_code"
+    },
+    {
+      "jan": "4573102725691",
+      "listed_name": "RG 1/144 RX-78-2 ガンダム Ver.2.0 [初音ミクVer.]",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102725691000&grp_id=5325",
+      "listed_release_date": null,
+      "source_url": "https://manual.bandai-hobby.net/?freeword=4573102725691",
+      "eligible": true,
+      "reason": "公式商品コードの先頭13桁をJANとして採用。商品対応の競合なし・承認待ち",
+      "kind": "発売日補完",
+      "id": "1c1a15bb16c91b6242dd89da",
+      "name": "RG 1/144 RX-78-2 ガンダム Ver.2.0 [初音ミクVer.]",
+      "official_manual_url": null,
+      "target_product_id": "operator-jan-4573102725691",
+      "release_date": null,
+      "verification_basis": "official_product_code"
+    }
+  ]
+}

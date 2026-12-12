@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "dictionary_version": "2026-11-25.2",
-  "dictionary_file": "gunpla_dictionary_2026-11-25.2.json",
-  "sha256": "10ebd7479ee6bde7c1c5894cc0aab62ace93afae24866c4cb0e188ec7cf1327c",
-  "product_count": 4101,
-  "barcode_count": 4670,
+  "dictionary_version": "2026-12-12.1",
+  "dictionary_file": "gunpla_dictionary_2026-12-12.1.json",
+  "sha256": "3f286691538c268bbff5b29c498d7825a51d4505eddf0e4e748c87345528dd5a",
+  "product_count": 4105,
+  "barcode_count": 4675,
   "pending_count": 0
 }
