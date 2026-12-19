@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dictionary_version": "2026-12-12.1",
+  "dictionary_version": "2026-12-19.1",
   "products": [
     {
       "product_id": "hg-import-v1-2",
@@ -41058,6 +41058,16 @@
       "image_url": null,
       "official_manual_url": null,
       "source_row": null
+    },
+    {
+      "product_id": "official-code-4580886845286",
+      "name": "HG 1/144 ムラサメ改(初期生産型)",
+      "grade": "HG",
+      "scale": "1/144",
+      "release_date": "2026-12-19",
+      "image_url": null,
+      "official_manual_url": null,
+      "source_row": null
     }
   ],
   "barcodes": {
@@ -80498,6 +80508,15 @@
       "verified_at": "2026-12-12",
       "verification_basis": "official_product_code",
       "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325"
+    },
+    "4580886845286": {
+      "product_id": "official-code-4580886845286",
+      "verification": "reviewed_match",
+      "source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325",
+      "matched_name": "HG 1/144 ムラサメ改(初期生産型)",
+      "verified_at": "2026-12-19",
+      "verification_basis": "official_product_code",
+      "candidate_source_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325"
     }
   }
 }
